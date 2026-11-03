@@ -203,10 +203,16 @@ we decided to adhere to in this project.
 * PHP files (PHP-CS-Fixer with the Symfony ruleset enabled)
 
    ```sh
-   docker compose run --rm phpfpm vendor/bin/php-cs-fixer check
+   docker compose run --rm phpfpm vendor/bin/php-cs-fixer fix --dry-run --diff
    ```
 
 * Markdown files (markdownlint standard rules)
+
+   ```sh
+   docker compose run --rm markdownlint markdownlint '**/*.md'
+   ```
+
+* YAML files (Prettier)
 
    ```sh
    docker compose run --rm prettier '**/*.{yml,yaml}' --check
@@ -220,10 +226,16 @@ we decided to adhere to in this project.
 * PHP files (PHP-CS-Fixer with the Symfony ruleset enabled)
 
    ```sh
-   docker compose run --rm phpfpm vendor/bin/php-cs-fixer fix --dry-run --diff
+   docker compose run --rm phpfpm vendor/bin/php-cs-fixer fix
    ```
 
 * Markdown files (markdownlint standard rules)
+
+   ```sh
+   docker compose run --rm markdownlint markdownlint '**/*.md' --fix
+   ```
+
+* YAML files (Prettier)
 
    ```sh
    docker compose run --rm prettier '**/*.{yml,yaml}' --write
