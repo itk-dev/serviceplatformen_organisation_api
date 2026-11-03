@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   filters.
 * Updated psalm to 6 and added `#[\Override]` attributes.
 
+## [1.1.4] 2026-10-27
+
+* Switched to maintained `nginx/nginx-unprivileged` image.
+
 ## [1.1.3] 2026-05-21
 
 * Security updates
