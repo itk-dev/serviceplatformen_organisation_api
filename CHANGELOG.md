@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-* Fixed `rolle` matching cf. README section.
+* Fixed `rolle` matching cf. [README](/README.md#rolle-labels) section.
 
 ## [1.1.4] 2026-10-27
 
