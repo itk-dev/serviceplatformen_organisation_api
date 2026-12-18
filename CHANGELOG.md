@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+* Fixed `rolle` matching cf. README section.
+
 ## [1.1.4] 2026-10-27
 
 * Switched to maintained `nginx/nginx-unprivileged` image.

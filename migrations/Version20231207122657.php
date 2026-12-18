@@ -40,19 +40,19 @@ CREATE OR REPLACE VIEW bruger AS
    
     -- Add email
     LEFT OUTER JOIN bruger_registrering_adresse AS bruger_registrering_adresse_email ON bruger_registrering.id = bruger_registrering_adresse_email.bruger_registrering_id
-        AND bruger_registrering_adresse_email.rolle_label = 'Bruger.Adresse.email'
+        AND bruger_registrering_adresse_email.rolle_label = '5d13e891-162a-456b-abf2-fd9b864df96d'
     LEFT OUTER JOIN adresse_registrering AS adresse_registrering_email ON bruger_registrering_adresse_email.reference_id_uuididentifikator = adresse_registrering_email.adresse_id
     LEFT OUTER JOIN adresse_registrering_egenskab AS adresse_registrering_egenskab_email ON adresse_registrering_email.id = adresse_registrering_egenskab_email.adresse_registrering_id
    
     -- Add telefon
     LEFT OUTER JOIN bruger_registrering_adresse AS bruger_registrering_adresse_telefon ON bruger_registrering.id = bruger_registrering_adresse_telefon.bruger_registrering_id
-        AND bruger_registrering_adresse_telefon.rolle_label = 'Bruger.Adresse.Telefon'
+        AND bruger_registrering_adresse_telefon.rolle_label = '5ef6be2d-59f4-4652-a680-585929924ba9'
     LEFT OUTER JOIN adresse_registrering AS adresse_registrering_telefon ON bruger_registrering_adresse_telefon.reference_id_uuididentifikator = adresse_registrering_telefon.adresse_id
     LEFT OUTER JOIN adresse_registrering_egenskab AS adresse_registrering_egenskab_telefon ON adresse_registrering_telefon.id = adresse_registrering_egenskab_telefon.adresse_registrering_id
    
     -- Add lokation
     LEFT OUTER JOIN bruger_registrering_adresse AS bruger_registrering_adresse_lokation ON bruger_registrering.id = bruger_registrering_adresse_lokation.bruger_registrering_id
-        AND bruger_registrering_adresse_lokation.rolle_label = 'Bruger.Adresse.Lokation'
+        AND bruger_registrering_adresse_lokation.rolle_label = 'ad04ac80-e24a-45a5-9dd9-8537a916ac74'
     LEFT OUTER JOIN adresse_registrering AS adresse_registrering_lokation ON bruger_registrering_adresse_lokation.reference_id_uuididentifikator = adresse_registrering_lokation.adresse_id
     LEFT OUTER JOIN adresse_registrering_egenskab AS adresse_registrering_egenskab_lokation ON adresse_registrering_lokation.id = adresse_registrering_egenskab_lokation.adresse_registrering_id
 ;

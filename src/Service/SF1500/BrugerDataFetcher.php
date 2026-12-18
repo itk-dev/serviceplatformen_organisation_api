@@ -157,7 +157,7 @@ class BrugerDataFetcher extends AbstractDataFetcher
             $rolle = $adresse->getRolle();
 
             $brugerRegistreringAdresse
-                ->setRolleLabel($rolle->getLabel())
+                ->setRolleLabel($rolle->getUUIDIdentifikator())
             ;
 
             $brugerRegistreringAdresse
