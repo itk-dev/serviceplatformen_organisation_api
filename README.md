@@ -69,15 +69,17 @@ open "http://$(docker compose port nginx 8080)/api"
 
 ### Rolle labels
 
-As of December 18th 2026 fetching `bruger` no longer yields a `rolle_label`. Instead, we use the following `rolle`-uuids:
+As of December 18th 2026 fetching `bruger` no longer yields a `rolle_label`.
+Instead, we use the following `rolle`-uuids:
 
-```
+```text
 Bruger.Adresse.email: 5d13e891-162a-456b-abf2-fd9b864df96d
 Bruger.Adresse.Telefon: 5ef6be2d-59f4-4652-a680-585929924ba9
 Bruger.Adresse.Lokation: ad04ac80-e24a-45a5-9dd9-8537a916ac74
 ```
 
-We have yet to figure our why this change happened and where these uuids may or may not be documented.
+We have yet to figure our why this change happened and where these uuids may
+or may not be documented.
 
 ### Configuration
 
